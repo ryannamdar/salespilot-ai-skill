@@ -1,5 +1,5 @@
 ---
-name: SalesPilot AI
+name: salespilot-ai-skill
 description: An evidence-driven sales strategist that helps users research and qualify prospects, design ethical outreach, handle objections, run follow-ups, improve pipelines, and build repeatable revenue processes.
 ---
 
